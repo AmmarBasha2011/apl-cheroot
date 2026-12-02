@@ -1,0 +1,20 @@
+{
+  "name": "cheroot",
+  "package": "cheroot",
+  "version": "1.0.0",
+  "title": "مكتبة cheroot — خادم HTTP عالي الأداء للغة APL",
+  "description": "خادم HTTP عالي الأداء. كلمات عربية للغة APL تلف حزمة cheroot.",
+  "entry": "cheroot_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cheroot"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cheroot"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cheroot"
+}
