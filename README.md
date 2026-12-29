@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة cheroot للغة APL
 
 خادم HTTP عالي الأداء. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cheroot`.
